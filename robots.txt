@@ -1,0 +1,6 @@
+# 프린트카페 지점 안내 사이트 — 검색엔진과 AI 검색·답변 봇 모두 허용
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+
+Sitemap: https://printcafe152.github.io/sitemap.xml
